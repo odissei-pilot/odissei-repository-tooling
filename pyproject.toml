@@ -5,7 +5,33 @@ description = "Repository standards, templates, and automation for ODISSEI inges
 readme = "README.md"
 requires-python = ">=3.14,<3.15"
 license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+    { name = "ODISSEI" },
+    { name = "DANS-KNAW" },
+    { name = "Laurens Tobias", email = "laurens.tobias@dans.knaw.nl" },
+]
+maintainers = [
+    { name = "ODISSEI maintainers" },
+    { name = "Laurens Tobias", email = "laurens.tobias@dans.knaw.nl" },
+]
+keywords = ["ODISSEI", "repository-automation", "software-quality"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.14",
+    "Typing :: Typed",
+]
 dependencies = ["pydantic>=2.12,<3", "pyyaml>=6.0.2,<7"]
+
+[project.urls]
+Changelog = "https://github.com/odissei-pilot/odissei-repository-tooling/releases"
+Contributors = "https://github.com/odissei-pilot/odissei-repository-tooling/graphs/contributors"
+Documentation = "https://github.com/odissei-pilot/odissei-repository-tooling#readme"
+Homepage = "https://github.com/odissei-pilot/odissei-repository-tooling"
+Issues = "https://github.com/odissei-pilot/odissei-repository-tooling/issues"
+Repository = "https://github.com/odissei-pilot/odissei-repository-tooling"
 
 [dependency-groups]
 dev = ["mypy>=1.18,<2", "pytest>=8.4,<9", "ruff>=0.12,<1"]

@@ -1,0 +1,40 @@
+repositories:
+  - name: odissei-contracts
+    kind: python-library
+    description: Internal library that defines requests, results, and errors exchanged between ingestion services
+  - name: ingestion-control-plane
+    kind: python-service
+    description: Stores configuration, dataset state, and operational history for ingestion workflows
+  - name: ingestion-workflow-orchestrator
+    kind: python-service
+    description: Coordinates ODISSEI ingestion workflows with Prefect
+  - name: odissei-harvester
+    kind: python-service
+    description: Harvests metadata from OAI-PMH and other data providers for the ODISSEI Portal
+  - name: transformer-service
+    kind: python-service
+    description: Converts harvested XML metadata to JSON for mapping and validation
+  - name: dataverse-mapper
+    kind: python-service
+    description: Maps provider metadata to the Dataverse metadata schema
+  - name: metadata-refiner
+    kind: python-service
+    description: Corrects metadata and applies publication rules
+  - name: metadata-enhancer
+    kind: python-service
+    description: Adds controlled vocabulary terms to dataset metadata
+  - name: dataverse-adapter
+    kind: python-service
+    description: Publishes and updates ODISSEI datasets in Dataverse
+  - name: notification-service
+    kind: python-service
+    description: Sends and tracks notifications about ingestion runs and operational cases
+  - name: ingestion-analytics-api
+    kind: python-service
+    description: Provides ingestion performance and quality statistics to the operations portal
+  - name: ingestion-operations-portal
+    kind: typescript-web
+    description: Helps operations staff manage sources and review ingestion cases and analytics
+  - name: ingestion-platform-deployment
+    kind: deployment
+    description: Contains deployment and operational configuration for the self-hosted ingestion platform

@@ -34,7 +34,12 @@ Issues = "https://github.com/odissei-pilot/odissei-repository-tooling/issues"
 Repository = "https://github.com/odissei-pilot/odissei-repository-tooling"
 
 [dependency-groups]
-dev = ["mypy>=1.18,<2", "pytest>=8.4,<9", "ruff>=0.12,<1"]
+dev = [
+    "mypy>=1.18,<2",
+    "pytest>=8.4,<9",
+    "ruff>=0.12,<1",
+    "types-pyyaml>=6.0.12,<7",
+]
 
 [build-system]
 requires = ["uv_build>=0.9,<1"]

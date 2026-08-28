@@ -25,6 +25,9 @@ classifiers = [
 ]
 dependencies = ["pydantic>=2.12,<3", "pyyaml>=6.0.2,<7"]
 
+[project.scripts]
+odissei-repos = "odissei_repository_tooling.cli:main"
+
 [project.urls]
 Changelog = "https://github.com/odissei-pilot/odissei-repository-tooling/releases"
 Contributors = "https://github.com/odissei-pilot/odissei-repository-tooling/graphs/contributors"

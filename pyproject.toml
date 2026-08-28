@@ -1,0 +1,33 @@
+[project]
+name = "odissei-repository-tooling"
+version = "0.1.0"
+description = "Repository standards, templates, and automation for ODISSEI ingestion services."
+readme = "README.md"
+requires-python = ">=3.14,<3.15"
+license = "Apache-2.0"
+dependencies = ["pydantic>=2.12,<3", "pyyaml>=6.0.2,<7"]
+
+[dependency-groups]
+dev = ["mypy>=1.18,<2", "pytest>=8.4,<9", "ruff>=0.12,<1"]
+
+[build-system]
+requires = ["uv_build>=0.9,<1"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "odissei_repository_tooling"
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.14"
+strict = true
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-config --strict-markers"
+testpaths = ["tests"]
